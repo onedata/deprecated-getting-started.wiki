@@ -10,7 +10,7 @@ Command `hostname -f`must return a FQDM.
 
 In order to configure that one needs to setup this in a DNS (hard way), edit /etc/hosts so that one of the lines looked like:
 ~~~
-<the ip of your machine or 172.0.0.1>    <hostname>.<some domain name>    <hostname>
+<ip of your machine or 172.0.0.1>    <hostname>.<some domain name>    <hostname>
 ~~~
 where `<hostname>.<some domain name>` forms a proper FQDN.
 
