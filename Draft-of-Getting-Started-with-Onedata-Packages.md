@@ -6,7 +6,7 @@
 
 ## Requirements
 
-Command `hostname -f`must return a FQDM.
+Command `hostname -f`must return a proper [FQDN](https://en.wikipedia.org/wiki/Fully_qualified_domain_name).
 
 In order to configure that one needs to setup this in a DNS (hard way), edit /etc/hosts so that one of the lines looked like:
 ~~~
